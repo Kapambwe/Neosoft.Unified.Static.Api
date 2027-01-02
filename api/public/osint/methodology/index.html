@@ -1,0 +1,30 @@
+{
+  "title": "Public OSINT Zambia Parliament source and relationship review",
+  "updatedOn": "2027-01-02",
+  "sections": [
+    {
+      "heading": "Scope",
+      "body": "This release contains public names from official National Assembly member profile pages and committee names/memberships from official committee pages captured locally."
+    },
+    {
+      "heading": "Source approval rule",
+      "body": "A source is included only when the official Parliament URL returned HTTP 200, its saved bytes match the recorded SHA-256, the HTML title matches the named person or committee, and the record maps to the captured page URL."
+    },
+    {
+      "heading": "Relationship approval rule",
+      "body": "MEMBER_OF is published only when the captured official committee page contains a linked profile URL and displayed name that exactly match a reviewed MP profile record. The relationship records snapshot observation date and citation locator; no membership date range is inferred."
+    },
+    {
+      "heading": "Privacy and risk policy",
+      "body": "Only public entity names, entity type, jurisdiction, role tags, committee membership, source metadata, and citations are included. Personal contact details, dates of birth, private identifiers, risk scores, and allegations are excluded."
+    },
+    {
+      "heading": "Unresolved candidates",
+      "body": "All other source graph relationship candidates are individually recorded as NeedsMoreEvidence and excluded from published relationships when endpoints or exact evidence are unresolved."
+    },
+    {
+      "heading": "Review record",
+      "body": "Source and relationship decisions were recorded by Codex (at explicit user direction) at 2027-01-02T12:18:12.461237+00:00. This is an assistant review under the user instruction, not a claim of independent organizational sign-off."
+    }
+  ]
+}
